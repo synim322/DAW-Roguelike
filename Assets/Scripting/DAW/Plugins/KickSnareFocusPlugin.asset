@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c7c74dc6e4f9ec4fa4aeed20b6e2a0c, type: 3}
+  m_Name: KickSnareFocusPlugin
+  m_EditorClassIdentifier: Assembly-CSharp::KickSnareFocusPlugin
+  pluginName: Kick & Snare Focus
+  description: Kicks and snares are heavily rewarded, while hats and bass matter
+    a bit less. Shape the groove through your core drums.
+  isPositive: 1
+  isNegative: 1
+  extraKickPoints: 5
+  extraSnarePoints: 5
+  hatPointsMultiplier: 0.5
+  bassPointsMultiplier: 0.7

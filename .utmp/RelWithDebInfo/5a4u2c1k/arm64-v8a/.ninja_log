@@ -1,0 +1,12 @@
+# ninja log v5
+61	511	7856808465977895	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	203a0aa90f76bbcd
+513	686	7856808467665052	C:/Users/Alienware/Desktop/Roguelike/DAW/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5a4u2c1k/obj/arm64-v8a/libswappywrapper.so	62f75fabe266f005
+27	1630	7856808477138272	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	3f9202ccf0aa2ed8
+34	1638	7856808477138272	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	9727706cb7ed1d99
+12	1689	7856808477715789	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	b5aecc262cafe1f3
+51	1701	7856808477857557	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	863904e7c99ceff4
+7	1749	7856808478366604	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	2e0c1db83d6c51b9
+42	1902	7856808479902315	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	cc6597c754ffcac9
+20	1918	7856808480058304	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	b21fbd348fc67cf9
+0	2008	7856808480952878	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	15e2f31524180308
+2008	2100	7856808481924434	C:/Users/Alienware/Desktop/Roguelike/DAW/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5a4u2c1k/obj/arm64-v8a/libgame.so	b085fafba1351678

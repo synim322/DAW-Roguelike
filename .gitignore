@@ -1,0 +1,43 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Bb]ee/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Rider / VS / VSCode
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.user
+*.userprefs
+
+# Crash and debug
+*.pidb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity caches
+*.unitypackage
+sysinfo.txt
+
+# Android / iOS / WebGL builds
+*.apk
+*.aab
+*.ipa
+*.exe
+*.app
+*.wasm
+*.data
+*.symbols.json
+
+# OS junk
+.DS_Store
+Thumbs.db

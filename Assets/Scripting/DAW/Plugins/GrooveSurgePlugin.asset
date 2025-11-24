@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 155e87cab5faa5b40893b166d2def35c, type: 3}
+  m_Name: GrooveSurgePlugin
+  m_EditorClassIdentifier: Assembly-CSharp::GrooveSurgePlugin
+  pluginName: Groove Surge
+  description: All your scoring explodes. Global score multiplier and max combo multiplier
+    are increased. Perfect for high-risk, high-score runs.
+  isPositive: 1
+  isNegative: 0
+  extraDifficultyMultiplier: 0.5
+  extraMaxComboMultiplier: 1

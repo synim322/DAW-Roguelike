@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b07ad882034184746a655b482d068961, type: 3}
+  m_Name: SafePlannerPlugin
+  m_EditorClassIdentifier: Assembly-CSharp::SafePlannerPlugin
+  pluginName: Safe Planner
+  description: More saves per round, but each action is worth less score. Great if
+    you like long, careful edits.
+  isPositive: 1
+  isNegative: 1
+  extraSavesPerRound: 3
+  actionPointsMultiplier: 0.75

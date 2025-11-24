@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91839f4983214b242af62eaff832a44e, type: 3}
+  m_Name: HarshAudiencePlugin
+  m_EditorClassIdentifier: Assembly-CSharp::HarshAudiencePlugin
+  pluginName: Harsh Audience
+  description: The crowd is unforgiving. Your current goal rises, and future levels
+    will demand even higher scores.
+  isPositive: 0
+  isNegative: 1
+  currentGoalIncrease: 300
+  baseGoalIncrease: 300
+  goalIncrementIncrease: 50
