@@ -325,6 +325,7 @@ public class GrooveScoreManager : MonoBehaviour
 
         if (patternController != null)
         {
+            // как и раньше: считаем приблизительный базовый грув из паттерна
             baseGrooveFromPattern = CalculateBaseGroove();
         }
 
@@ -337,6 +338,7 @@ public class GrooveScoreManager : MonoBehaviour
             pendingScore = 0;
         }
 
+        // тратим сейв
         savesLeft = Mathf.Max(0, savesLeft - 1);
 
         if (logScoring)
@@ -348,6 +350,20 @@ public class GrooveScoreManager : MonoBehaviour
 
         OnStatsChanged?.Invoke();
 
+        // 🔥 НОВОЕ: как только набрали достаточно очков — сразу успех раунда
+        if (totalGrooveScore >= goal)
+        {
+            if (logScoring)
+            {
+                Debug.Log($"[GrooveScore] ROUND FINISHED EARLY BY GOAL. " +
+                          $"Total={totalGrooveScore}, Goal={goal}, Level={currentLevelIndex}");
+            }
+
+            OnRoundFinished?.Invoke(true);
+            return;
+        }
+
+        // СТАРОЕ ПОВЕДЕНИЕ: если сейвы кончились — проверяем успех/фейл
         if (savesLeft == 0)
         {
             bool success = totalGrooveScore >= goal;

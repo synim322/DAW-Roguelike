@@ -17,46 +17,32 @@ public class PatternResetUI : MonoBehaviour
     }
 
     /// <summary>
-    /// Вызывается из UI-кнопки Reset.
-    /// Делает драмку полностью пустой.
+    /// Вызывается из кнопки UI (OnClick).
     /// </summary>
-    public void ResetPattern()
+    public void OnResetClicked()
     {
         if (pattern == null)
-        {
             pattern = PatternController.Instance;
-            if (pattern == null)
-            {
-                Debug.LogWarning("PatternResetUI: PatternController не найден в сцене.");
-                return;
-            }
-        }
 
-        int steps = pattern.stepsCount;
-
-        // Проходим по всем дорожкам и шагам, выключая активные ячейки.
-        foreach (TrackType track in System.Enum.GetValues(typeof(TrackType)))
+        if (pattern == null)
         {
-            for (int i = 0; i < steps; i++)
-            {
-                if (pattern.IsCellActive(track, i))
-                {
-                    // ToggleCell переключит true -> false
-                    pattern.ToggleCell(track, i);
-                }
-            }
+            Debug.LogWarning("[PatternResetUI] Нет PatternController в сцене.");
+            return;
         }
 
-        // Обновляем визуал всех StepButton, чтобы сетка стала пустой и визуально.
+        // Сбрасываем паттерн (выключаем все шаги).
+        pattern.ResetAll();
+
+        // Обновляем визуал всех StepButton, чтобы спрятать активные клетки.
 #if UNITY_2023_1_OR_NEWER
         StepButton[] buttons = Object.FindObjectsByType<StepButton>(FindObjectsSortMode.None);
 #else
         StepButton[] buttons = Object.FindObjectsOfType<StepButton>();
 #endif
-
         foreach (var btn in buttons)
         {
-            btn.RefreshFromPattern();
+            if (btn != null)
+                btn.RefreshFromPattern();
         }
 
         Debug.Log("[PatternResetUI] Паттерн сброшен, все шаги выключены.");

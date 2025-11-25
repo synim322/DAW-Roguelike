@@ -269,9 +269,34 @@ public class RunManager : MonoBehaviour
         if (roundEndPanel != null)
             roundEndPanel.SetActive(false);
 
-        // Повышаем уровень и начинаем новый раунд.
+        // Повышаем уровень и начинаем новый раунд по очкам.
         groove.AdvanceLevel();
         groove.ResetScoreAndRound();
+
+        // 🔁 Очистка паттерна (вся драмка в ноль)
+        if (pattern != null)
+        {
+            pattern.ResetAll();
+
+            // Обновляем визуал всех StepButton (как в PatternResetUI)
+#if UNITY_2023_1_OR_NEWER
+            StepButton[] buttons = Object.FindObjectsByType<StepButton>(FindObjectsSortMode.None);
+#else
+            StepButton[] buttons = Object.FindObjectsOfType<StepButton>();
+#endif
+            foreach (var btn in buttons)
+            {
+                if (btn != null)
+                    btn.RefreshFromPattern();
+            }
+        }
+
+        // 🎲 Новый рандомный набор звуков
+        var randomizer = FindObjectOfType<RoundSampleRandomizer>();
+        if (randomizer != null)
+        {
+            randomizer.AssignRandomClips();
+        }
     }
 
     /// <summary>
@@ -290,6 +315,33 @@ public class RunManager : MonoBehaviour
 
         groove.AdvanceLevel();
         groove.ResetScoreAndRound();
+
+        // Очистка паттерна
+        if (pattern == null)
+            pattern = PatternController.Instance;
+
+        if (pattern != null)
+        {
+            pattern.ResetAll();
+
+#if UNITY_2023_1_OR_NEWER
+            StepButton[] buttons = Object.FindObjectsByType<StepButton>(FindObjectsSortMode.None);
+#else
+        StepButton[] buttons = Object.FindObjectsOfType<StepButton>();
+#endif
+            foreach (var btn in buttons)
+            {
+                if (btn != null)
+                    btn.RefreshFromPattern();
+            }
+        }
+
+        // Новый набор сэмплов
+        var randomizer = FindObjectOfType<RoundSampleRandomizer>();
+        if (randomizer != null)
+        {
+            randomizer.AssignRandomClips();
+        }
 
         if (roundEndPanel != null)
             roundEndPanel.SetActive(false);
@@ -313,10 +365,38 @@ public class RunManager : MonoBehaviour
 
         groove.ResetForNewRun();
 
+        // Очистка паттерна
+        if (pattern == null)
+            pattern = PatternController.Instance;
+
+        if (pattern != null)
+        {
+            pattern.ResetAll();
+
+#if UNITY_2023_1_OR_NEWER
+            StepButton[] buttons = Object.FindObjectsByType<StepButton>(FindObjectsSortMode.None);
+#else
+        StepButton[] buttons = Object.FindObjectsOfType<StepButton>();
+#endif
+            foreach (var btn in buttons)
+            {
+                if (btn != null)
+                    btn.RefreshFromPattern();
+            }
+        }
+
+        // Новый набор сэмплов
+        var randomizer = FindObjectOfType<RoundSampleRandomizer>();
+        if (randomizer != null)
+        {
+            randomizer.AssignRandomClips();
+        }
+
         if (pluginChoiceRoot != null)
             pluginChoiceRoot.SetActive(false);
 
         if (roundEndPanel != null)
             roundEndPanel.SetActive(false);
     }
+
 }
